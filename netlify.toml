@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "http://123.60.85.191:8000/:splat"
+  status = 200
+  force = true
